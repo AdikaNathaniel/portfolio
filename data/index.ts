@@ -156,7 +156,7 @@ export const navItems = [
       des: "Quality control app that plots control charts for product weights and tracks batch colour consistency with p-charts.",
       img: "/weighwise.png",
       iconLists: ["/next.svg", "/ts.svg", "/tail.svg"],
-      link: "https://weighwise.vercel.app/",
+      link: "https://processwise.vercel.app/",
     },
     {
       id: 12,
