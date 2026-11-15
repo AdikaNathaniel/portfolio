@@ -76,7 +76,7 @@ export const navItems = [
       des: "Full-stack e-commerce mobile app for a premium gifting brand in Ghana.",
       img: "/craftelle.png",
       iconLists: ["/flutter.svg", "/nestjs.svg", "/mongodb.svg"],
-      link: "https://github.com/AdikaNathaniel/Craftelle",
+      link: "https://play.google.com/store/apps/details?id=com.craftelle.app",
     },
     {
       id: 2,
