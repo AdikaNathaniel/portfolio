@@ -198,7 +198,7 @@ export const navItems = [
       { src: "/hardware/sensor-test.jpg", caption: "Testing a sensor", alt: "A sensor and a display board held in front of a bench power supply" },
       { src: "/hardware/breadboard.jpg", caption: "Breadboard prototype", alt: "Jumper wires connecting two boards on a breadboard" },
       { src: "/hardware/sensor-board.jpg", caption: "Assembled sensor board", alt: "A battery and several sensor modules mounted on a perforated board" },
-      { src: "/hardware/enclosure.jpg", caption: "Inside the enclosure", alt: "A sensor board fitted into a green enclosure with a black strap" },
+      { src: "/hardware/enclosure.jpg", caption: "Inside the wearable device’s enclosure", alt: "A sensor board inside the wearable device’s green enclosure with a black strap" },
       { src: "/hardware/tracker-bench.jpg", caption: "Tracker on the bench", alt: "Side view of the tracker beside an open laptop on a workbench", objectPosition: "50% 63%" },
       { src: "/hardware/tracker-close-up.jpg", caption: "Tracker close-up", alt: "Front view of the tracker in its black enclosure with cables attached", objectPosition: "50% 53%" },
       { src: "/hardware/camera-setup.jpg", caption: "Prototyping with a Raspberry Pi Zero W and camera", alt: "Camera module, battery, switch and Raspberry Pi Zero W laid out on a wooden workbench", objectPosition: "95% 50%" },
