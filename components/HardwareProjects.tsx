@@ -150,7 +150,7 @@ export default function HardwareProjects() {
             From code to <span className="text-purple">circuits</span>
           </h2>
           <p className="mt-4 max-w-md text-base leading-relaxed text-white-100">
-            Take a closer look at my sensor prototypes and the hardware behind BirdGuard.
+            Explore my sensor prototypes and the hardware behind BirdGuard, then watch a live test of a wearable device in a clinic.
           </p>
           <a
             href={album}

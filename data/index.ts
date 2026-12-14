@@ -213,6 +213,10 @@ export const navItems = [
         title: "Laser relay setup",
         src: "/hardware/laser-relay-setup.mp4",
       },
+      {
+        title: "Live Testing of a Wearable Device in a Clinic",
+        src: "/hardware/wearable-device-clinic.mp4",
+      },
     ],
   };
 
