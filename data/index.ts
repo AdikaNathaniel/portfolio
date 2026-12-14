@@ -192,6 +192,30 @@ export const navItems = [
     },
   ];
   
+  export const hardware = {
+    album: "https://photos.app.goo.gl/zNFxYxcyWZxvauG68",
+    photos: [
+      { src: "/hardware/sensor-test.jpg", caption: "Testing a sensor", alt: "A sensor and a display board held in front of a bench power supply" },
+      { src: "/hardware/breadboard.jpg", caption: "Breadboard prototype", alt: "Jumper wires connecting two boards on a breadboard" },
+      { src: "/hardware/sensor-board.jpg", caption: "Assembled sensor board", alt: "A battery and several sensor modules mounted on a perforated board" },
+      { src: "/hardware/enclosure.jpg", caption: "Inside the enclosure", alt: "A sensor board fitted into a green enclosure with a black strap" },
+      { src: "/hardware/tracker-bench.jpg", caption: "Tracker on the bench", alt: "Side view of the tracker beside an open laptop on a workbench", objectPosition: "50% 63%" },
+      { src: "/hardware/tracker-close-up.jpg", caption: "Tracker close-up", alt: "Front view of the tracker in its black enclosure with cables attached", objectPosition: "50% 53%" },
+      { src: "/hardware/camera-setup.jpg", caption: "Prototyping with a Raspberry Pi Zero W and camera", alt: "Camera module, battery, switch and Raspberry Pi Zero W laid out on a wooden workbench", objectPosition: "95% 50%" },
+      { src: "/hardware/component-built.jpg", caption: "ESP32-S3 DFRobot MCU Setup", alt: "ESP32-S3 DFRobot MCU setup with a camera lens mounted in a black enclosure", objectPosition: "50% 30%" },
+    ],
+    videos: [
+      {
+        title: "BirdGuard casing & tracker",
+        src: "/hardware/birdguard-casing-tracker.mp4",
+      },
+      {
+        title: "Laser relay setup",
+        src: "/hardware/laser-relay-setup.mp4",
+      },
+    ],
+  };
+
   // export const testimonials = [
   //   {
   //     quote:
@@ -284,37 +308,49 @@ export const navItems = [
   
   export const workExperience = [
     {
+      id: 4,
+      title: "Research Engineer",
+      company: "AgroMech Frontiers Limited",
+      desc: "Built a Raspberry Pi system that detects and repels birds in real-time.",
+      thumbnail: "/experience-camera.svg",
+    },
+    {
+      id: 5,
+      title: "Software Engineer",
+      company: "Iron Forge Technologies",
+      desc: "Built an AI recruitment platform that cut the time to shortlist candidates by 75%.",
+      thumbnail: "/experience-software.svg",
+    },
+    {
+      id: 6,
+      title: "Teaching and Research Assistant",
+      company: "University of Ghana",
+      desc: "Helped teach 11 computer engineering courses and guided final-year research projects.",
+      thumbnail: "/experience-academic.svg",
+    },
+    {
       id: 1,
-      title: "Software Engineer Intern at HUBTEL",
-      desc: "Assisted in the development of HUBTEL FRONTEND CLI TOOL and enhancing productivity of software engineers by upgrade of HUBTEL DevDocs ",
-      className: "md:col-span-2",
+      title: "Software Engineer Intern",
+      company: "Hubtel",
+      desc: "Helped build the Hubtel Frontend CLI and improved the documentation for developers.",
       thumbnail: "/exp4.svg",
     },
     {
       id: 2,
-      title: "Research Engineer Intern at IT CONSORTIUM",
-      desc: "Investigated existing research and industry benchmarks to understand best practices in SYNTHETIC LICENSE PLATE GENERATION",
-      className: "md:col-span-2", // change to md:col-span-2
+      title: "Research Engineer Intern",
+      company: "IT Consortium",
+      desc: "Studied research and industry benchmarks for generating synthetic license plates.",
       thumbnail: "/exp2.svg",
     },
     {
       id: 3,
-      title: "Software Engineer Intern at MAYARESA TECHNOLOGIES",
-      desc: "Built responsive React components and pages to help improve internal workflows and productivity.",
-      className: "md:col-span-2", // change to md:col-span-2
+      title: "Software Engineer Intern",
+      company: "Mayaresa Technologies",
+      desc: "Built responsive React components and pages to improve internal workflows.",
       thumbnail: "/exp1.svg",
-    }
-    // ,
-    
-    // {
-    //   id: 4,
-    //   title: "Lead Frontend Developer",
-    //   desc: "Developed and maintained user-facing features using modern frontend technologies.",
-    //   className: "md:col-span-2",
-    //   thumbnail: "/exp3.svg",
-    // },
+    },
   ];
-  
+
   export const socialMedia = [
   {
     id: 1,
@@ -332,5 +368,3 @@ export const navItems = [
     link: "https://www.linkedin.com/in/nathanieladika/",
   },
 ];
-
-  

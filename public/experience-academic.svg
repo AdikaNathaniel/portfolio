@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100">
+  <defs>
+    <linearGradient id="gown" x1=".66" y1="-.2" x2=".36" y2="1">
+      <stop stop-color="#F4AC24"/>
+      <stop offset="1" stop-color="#FF00C1"/>
+    </linearGradient>
+    <linearGradient id="robe" x1=".6" y1="0" x2=".2" y2="1">
+      <stop stop-color="#F4AC24"/>
+      <stop offset="1" stop-color="#FF00C1"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#77007C" stop-opacity="0"/>
+      <stop offset="1" stop-color="#77007C"/>
+    </linearGradient>
+    <linearGradient id="cap" x1=".55" y1="0" x2=".35" y2="1">
+      <stop stop-color="#A76DFC"/>
+      <stop offset="1" stop-color="#5C1CB2"/>
+    </linearGradient>
+    <linearGradient id="left" x1=".3" y1="0" x2=".8" y2="1">
+      <stop stop-color="#A76DFC"/>
+      <stop offset="1" stop-color="#5C1CB2"/>
+    </linearGradient>
+    <linearGradient id="right" x1=".8" y1="0" x2=".1" y2="1">
+      <stop stop-color="#A76DFC"/>
+      <stop offset="1" stop-color="#461885"/>
+    </linearGradient>
+  </defs>
+  <path d="M36 24q-3 14 5 23l-6 4C22 54 15 63 9 82q-3 11 7 12h88q10-1 7-12c-6-19-13-28-26-31l-6-4q8-9 5-23Z" fill="url(#gown)"/>
+  <path d="M36 26q2 25 24 34 22-9 24-34Z" fill="url(#shadow)"/>
+  <path d="M41 26c1 14 8 28 19 30 11-2 18-16 19-30Z" fill="#00042D"/>
+  <path d="m40 45 20 18 20-18 6 6-26 27-26-27Z" fill="url(#robe)"/>
+  <path d="M35 18v15q25-10 50 0V18Z" fill="url(#right)"/>
+  <path d="M15 16v3l45 13 45-13v-3Z" fill="#461885"/>
+  <path d="M15 16 60 2l45 14-45 13Z" fill="url(#cap)"/>
+  <path d="M60 15 25 19v14" fill="none" stroke="#F4AC24" stroke-width="2"/>
+  <path d="M25 29q-4 11-4 16 4 2 8 0 0-5-4-16Z" fill="url(#robe)"/>
+  <circle cx="25" cy="31" r="2.5" fill="#F4AC24"/>
+  <ellipse cx="60" cy="15" rx="4" ry="2" fill="#F4AC24"/>
+  <path d="m20 63 12 22H17l-6 6q-3 3 5 3h88q8 0 5-3l-6-6H88l12-22Z" fill="url(#shadow)"/>
+  <path d="M26 55q19-2 34 10 15-12 34-10v30H26Z" fill="white"/>
+  <path d="M22 57 60 65v33L28 90Z" fill="url(#left)"/>
+  <path d="M98 57 60 65v33l32-8Z" fill="url(#right)"/>
+  <path d="M57 65h6v32h-6Z" fill="#461885" opacity=".56"/>
+  <path d="M9 87c3-6 12-11 20-11q5 0 5 4l-1 6q-1 4-7 6c-9 4-18 2-17-5Zm102 0c-3-6-12-11-20-11q-5 0-5 4l1 6q1 4 7 6c9 4 18 2 17-5Z" fill="url(#gown)"/>
+</svg>

@@ -1,56 +1,41 @@
-/* eslint-disable @next/next/no-img-element */
+import Image from 'next/image'
 import { workExperience } from '@/data'
-import React from 'react'
 import { Button } from './MovingBorders'
 
-const Experience = () => {
+export default function Experience() {
   return (
-    <div className='py-20'  id='testimonials'>
-    <h1 className='heading'>
-       My   {' '}
-<span  className='text-purple'>
-    Work Experience
- </span>
-     </h1>
- <div className='w-full mt-12 grid lg:grid-cols-1
-grid-cols-1 gap-10'>
-    {/* To update when work experiences increase,
-    <div className='w-full mt-12 grid lg:grid-cols-4
-grid-cols-1 gap-10'>
-    This holds columns for 4 work experiences
-    */}
-              {workExperience.map((card) => (
-                  <Button
-                      key={card.id}
-                      duration={Math.floor(Math.random() * 10000) + 10000}
-                      borderRadius='1.75rem'
-                      className='flex-1 text-white
-                      border-neutral-200 dark'>
-                    <div
-                       className='flex lg:flex-row flex-col
-                       lg:items-center p-3 py-6 md:p-5 lg:p-10
-                       gap-2'>
-                           <img    
-                               src={card.thumbnail}
-                               alt={card.thumbnail}
-                               className='lg:w-32 md:w-20
-                               w-16'/>
-                          <div  className='lg:ms-5'>
-                              <h1 className='text-start
-                              text-xl md:text-2xl font-bold'>
-                                     {card.title}
-                                </h1>
-                                <p className='text-start text-white-100 mt-3
-                                font-semibold'>
-                                       {card.desc}
-                                </p>
-                          </div>
-                    </div>
-                  </Button>
-              ))}
-    </div>
-    </div>
+    <section id="experience" className="py-20" aria-labelledby="experience-heading">
+      <h2 id="experience-heading" className="heading">
+        My <span className="text-purple">Work Experience</span>
+      </h2>
+
+      <div className="mt-12 flex w-full flex-col gap-6">
+        {workExperience.map(({ id, title, company, desc, thumbnail }) => (
+          <Button
+            as="article"
+            key={id}
+            duration={10000 + id * 1200}
+            containerClassName="group w-full"
+            className="justify-start gap-4 px-4 py-5 text-left sm:gap-7 sm:px-8 sm:py-7 lg:px-10"
+          >
+            <Image
+              src={thumbnail}
+              alt=""
+              width={128}
+              height={100}
+              className="h-12 w-12 shrink-0 object-contain motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:-rotate-3 sm:h-20 sm:w-24 lg:h-24 lg:w-32"
+            />
+            <div>
+              <h3 className="text-lg font-bold leading-snug sm:text-xl lg:text-2xl">
+                {title} at <span className="text-purple">{company}</span>
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-white-100 sm:text-base">
+                {desc}
+              </p>
+            </div>
+          </Button>
+        ))}
+      </div>
+    </section>
   )
 }
-
-export default Experience

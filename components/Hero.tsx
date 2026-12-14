@@ -63,6 +63,7 @@ const Hero = () => {
                         'a Backend Developer',
                         'a Mobile App Developer',
                         'an IoT Engineer',
+                        'a Research Engineer',
                       ]}
                     />
             </p>

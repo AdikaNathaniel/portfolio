@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100">
+  <defs>
+    <linearGradient id="pcb" x1=".9" y1="0" x2=".2" y2="1">
+      <stop stop-color="#AA51E0"/>
+      <stop offset="1" stop-color="#461885"/>
+    </linearGradient>
+    <linearGradient id="barrel" x1="0" y1="0" x2=".1" y2="1">
+      <stop stop-color="#A76DFC"/>
+      <stop offset=".21" stop-color="#5C1CB2"/>
+      <stop offset=".55" stop-color="#461885"/>
+      <stop offset=".86" stop-color="#00042D"/>
+      <stop offset="1" stop-color="#461885"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".72" y1="0" x2=".3" y2="1">
+      <stop stop-color="#F4AC24"/>
+      <stop offset="1" stop-color="#FF00C1"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".15" y1=".1" x2=".9" y2=".86">
+      <stop stop-color="#AA51E0"/>
+      <stop offset=".55" stop-color="#461885"/>
+      <stop offset="1" stop-color="#77007C"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".6" y1="0" x2=".4" y2="1">
+      <stop stop-color="#FFAD4B"/>
+      <stop offset="1" stop-color="#77007C"/>
+    </linearGradient>
+  </defs>
+  <g transform="matrix(1 -.19 0 1 10 20)">
+    <rect x="-4" y="-2" width="84" height="79" rx="7" fill="#461885"/>
+    <rect width="80" height="78" rx="6" fill="url(#pcb)"/>
+    <path d="M6 24H20L33 11H59M6 30H21L34 17H52M6 49H19L35 65H50M6 55H17L33 71H49" fill="none" stroke="#A76DFC" stroke-width="1.5"/>
+    <path d="M7 7h6v6H7zm60 0h6v6h-6zM7 65h6v6H7z" fill="#00042D"/>
+    <path d="M1 34h21v10H1z" fill="#461885"/>
+    <path d="M4 35v8m5-8v8m5-8v8" stroke="#FFAD4B" stroke-width="2.5"/>
+    <path d="M30 1v5m5-5v5m5-5v5m5-5v5m5-5v5" stroke="#00042D" stroke-opacity=".65" stroke-width="3"/>
+    <path d="M40 9C8 9 8 72 40 72L68 81V18Z" fill="#00042D" opacity=".6"/>
+    <path d="M42 8C7 8 7 70 42 70l26 10V18Z" fill="url(#barrel)"/>
+    <path d="M48 10C14 10 14 72 48 72M54 13C20 13 20 75 54 75" fill="none" stroke="#00042D" stroke-opacity=".35" stroke-width="2"/>
+    <ellipse cx="66" cy="49" rx="33" ry="36" fill="url(#barrel)"/>
+    <ellipse cx="69" cy="50" rx="32" ry="36" fill="url(#rim)"/>
+    <ellipse cx="70" cy="50" rx="28" ry="32" fill="#00042D"/>
+    <g transform="translate(70 50) scale(.88 1)">
+      <circle r="26" fill="url(#glass)"/>
+      <path d="M-23-12Q-12-24 12-23A26 26 0 0 0-23-12ZM23 12Q12 24-12 23A26 26 0 0 0 23 12Z" fill="url(#edge)"/>
+      <path d="M-26 0Q-14-18 0-14T26-1Q12-11-2-5T-26 0Z" fill="#A76DFC" opacity=".55"/>
+      <circle r="15" fill="#00042D"/>
+      <circle cx="-8" cy="-9" r="6" fill="#A76DFC"/>
+      <circle cx="-10" cy="-11" r="2.5" fill="white"/>
+      <path d="M2 20Q16 18 22 5Q20 19 2 20Z" fill="#FF00C1"/>
+    </g>
+  </g>
+</svg>
